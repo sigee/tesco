@@ -1,0 +1,12 @@
+@defaultMessage Use StringBuilder; it is more efficient
+java.lang.StringBuffer
+
+@defaultMessage Please do not try to stop the world
+java.lang.System#gc()
+
+@defaultMessage Please do not try to kill the world
+java.lang.System#exit(int)
+java.lang.Runtime#exit(int)
+
+@defaultMessage For an enum, use == rather than equals
+java.lang.Enum#equals(java.lang.Object)
